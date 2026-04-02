@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Clients</title>
+    <link rel="stylesheet" href="/css/client.css">
+</head>
+<body>
+    <%- include('navbar') -%> 
+
+
+<!-- Section cartes clients -->
+<section class="cards-container">
+    <% resultatClient.forEach(resultat => { %>
+        <div class="card">
+            <div class="card-content">
+                <p><strong>Nom :</strong> <%= resultat.nom %></p>
+                <p><strong>Prénom : </strong><%= resultat.prenom %></p>
+                <p><strong>Adresse :</strong> <%= resultat.adresse %></p>
+                <p><strong>Téléphone :</strong> <%= resultat.numero %></p>
+                 <p><strong>Email :</strong> <%= resultat.email %></p>
+            </div>
+        </div>
+    <% }); %>
+</section>
+
+</body>
+</html>

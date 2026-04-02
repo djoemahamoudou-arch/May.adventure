@@ -1,0 +1,45 @@
+/* Style global du header */
+header {
+    background-color: #499e90; /* Couleur verte */
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky; /* le header reste en haut au scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+/* Navigation principale */
+#main {
+    display: flex;
+    justify-content: center; /* centre les liens horizontalement */
+    gap: 40px; /* espace entre les liens */
+    flex-wrap: wrap; /* s’adapte sur petits écrans */
+}
+
+/* Liens de navigation */
+#main a {
+    color: #fff; /* texte blanc */
+    text-decoration: none; /* supprime le soulignement */
+    font-weight: bold;
+    font-size: 18px;
+    padding: 5px 10px;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+/* Effet au survol */
+#main a:hover {
+    color: #e0f7ea; /* couleur plus claire */
+    border-bottom: 2px solid #fff; /* petit soulignement animé */
+}
+
+/* Responsive: petits écrans */
+@media (max-width: 600px) {
+    #main {
+        flex-direction: column; /* liens empilés */
+        align-items: center;
+        gap: 15px;
+    }
+    #main a {
+        font-size: 16px;
+    }
+}

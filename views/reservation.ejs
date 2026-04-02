@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réserver votre sortie en mer</title>
+    <link rel="stylesheet" href="/css/reserver.css">
+</head>
+<body>
+ <%- include('navbar') -%>    
+    
+<div class="hero-small">
+    <div class="hero-content">
+        <h1>Sortie en mer</h1>
+        <b>
+            Voir les dauphins à Mayotte, observer les baleines en saison, ressentir l’océan loin du lagon.
+            Mayadventure propose une sortie bateau en petit groupe au départ de Koungou.
+        </b>
+    </div>
+</div>
+
+<div class="hero">
+    <h4>Réservez votre sortie en mer</h4>
+</div>
+
+<div class="row">
+
+    <section class="sortie">
+        <div class="container">
+            <div class="image"></div>
+            <div class="content">
+                <h2>Sortie de Kayak</h2>
+                <p><strong>Embarquez</strong> pour 2 heures d'aventure maritime</p>
+                <ul>
+                    <li>⏱ Durée : 10 heures</li>
+                    <li>✔ Tarif adulte : 39 euros</li>
+                    <li>✔ Tarif -12 ans : 29 euros</li>
+                </ul>
+                <p class="info">Rendez-vous 20 minutes avant la sortie.</p><br>
+                 <p class="info">On est disponible tout les jours sauf le lundi et mardi</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sortie">
+        <div class="container">
+            <div class="image"></div>
+            <div class="content">
+                <h2>Sortie Bateau au Lagon</h2>
+                <p><strong>Partez</strong> à la découverte du lagon.</p>
+                <ul>
+                    <li>⏱ Durée : 4 heures</li>
+                    <li>✔ Tarif adulte : 49 euros</li>
+                    <li>✔ Tarif -12 ans : 35 euros</li>
+                </ul>
+                <p class="info">Rendez-vous 20 minutes avant le départ.</p><br>
+                 <p class="info">On est disponible tout les jours sauf le lundi et mardi</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sortie">
+        <div class="container">
+            <div class="image"></div>
+            <div class="content">
+                <h2>Sortie Plongée</h2>
+                <p><strong>Explorez</strong> les fonds marins.</p>
+                <ul>
+                    <li>⏱ Durée : 3 heures</li>
+                    <li>✔ Tarif adulte : 70 euros</li>
+                    <li>✔ Tarif -12 ans : 55 euros</li>
+                </ul>
+                <p class="info">Équipement fourni.</p><br>
+                 <p class="info">On est disponible tout les jours sauf le lundi et mardi</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sortie">
+        <div class="container">
+            <div class="image"></div>
+            <div class="content">
+                <h2>Observation des Dauphins</h2>
+                <p><strong>Vivez</strong> un moment magique.</p>
+                <ul>
+                    <li>⏱ Durée : 3 heures</li>
+                    <li>✔ Tarif adulte : 60 euros</li>
+                    <li>✔ Tarif -12 ans : 45 euros</li>
+                </ul>
+                <p class="info">Départ tôt le matin.</p><br>
+                 <p class="info">On est disponible tout les jours sauf le lundi et mardi</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="row">
+
+<section class="card2-content">
+<% resultatReservation.forEach(resultat => { %>
+    <div class="card2">
+        <img src="/image/sortie kayak.jpg" alt="Avatar">
+        <div class="card-contente">
+            <p><strong>Nom :</strong> <%= resultat.nom %></p>
+            <p><strong>Prénom :</strong> <%= resultat.prenom %></p>
+            <p><strong>Numéro :</strong> <%= resultat.numero %></p>
+            <p><strong>Email :</strong> <%= resultat.email %></p>
+            <p><strong>Date réservation :</strong> <%= resultat.date_reservation %></p>
+            <p><strong>Nombre de personnes :</strong> <%= resultat.nombre_personnes %></p>
+            <p><strong>Titre sortie :</strong> <%= resultat.titre_sortie %></p>
+        </div>
+    </div>
+<% }); %>
+</section>
+
+<section>
+    <button id="myBtn">Réserver</button>
+
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2>Réserver votre place</h2>
+            </div>
+            <form action="/api/reservation" method="POST">
+                <input type="text" name="nom" placeholder="Nom" required><br>
+                <input type="text" name="prenom" placeholder="Prénom" required><br>
+                <input type="tel" name="numero" placeholder="Numéro" required><br>
+                <input type="email" name="email" placeholder="Email" required><br>
+                <input type="date" name="date_reservation" placeholder="Date de réservation" required><br>
+                <input type="number" name="nombre_personnes" placeholder="Nombre de personnes" required><br>
+                <input type="text" name="titre_sortie" placeholder="Titre de la sortie" required><br><br>
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+    </div>
+</section>
+</div>
+
+
+
+
+
+
+<!-- Formulaire ajout client -->
+<section>
+    <button id="myBtn1">Inscription</button>
+      <div id="myModal1" class="modal1">
+        <div class="modal-content1">
+            <div class="modal-header1">
+                <span class="close1">&times;</span>
+                <h2>Créer votre compte</h2>
+             <form action="/api/client" method="POST">
+            <input type="text" name="nom" placeholder="Nom" required>
+            <input type="text" name="prenom" placeholder="Prénom" required>
+            <input type="text" name="adresse" placeholder="Téléphone" required>
+            <input type="text" name="numero" placeholder="Adresse" required>
+            <input type="email" name="email" placeholder="email" required>
+            <button type="submit">Ajouter</button>
+      </form>
+        </div>
+    </div>
+</section>
+
+<script src="/script.js"></script>
+</body>
+</html>

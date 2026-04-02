@@ -1,0 +1,20 @@
+body{
+    background-image: url(/image/fond.jpg);
+    background-size: cover;        /* l'image couvre tout l'écran */
+    background-position: center;   /* centre l'image */
+    background-repeat: no-repeat;  /* évite la répétition */
+    height: 100vh;
+}
+
+.btn {
+    position: fixed;
+    bottom: 20px;          /* espace depuis le bas */
+    left: 50%;             /* centre horizontal */
+    transform: translateX(-50%); /* ajuste parfaitement au centre */
+    
+    padding: 12px 25px;
+    background-color: #4c9490;
+    color: rgb(255, 255, 255);
+    border-radius: 25px;
+    text-decoration: none;
+}

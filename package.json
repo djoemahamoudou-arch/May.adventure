@@ -1,0 +1,28 @@
+{
+  "name": "may.adventure",
+  "version": "1.0.0",
+  "description": "\"je vais créer une platforme pour gérer les sorties en mer.\"",
+  "keywords": [],
+  "homepage": "https://github.com/djoemahamoudou-arch/May.adventure#readme",
+  "bugs": {
+    "url": "https://github.com/djoemahamoudou-arch/May.adventure/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/djoemahamoudou-arch/May.adventure.git"
+  },
+  "license": "ISC",
+  "author": "Mahamoudou Rachid",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "express-myconnection": "^1.0.4",
+    "mysql2": "^3.20.0",
+    "nodemon": "^3.1.14"
+  }
+}
