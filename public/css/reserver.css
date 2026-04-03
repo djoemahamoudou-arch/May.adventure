@@ -100,22 +100,38 @@ b{
     background-position: center;
 }
 
-/* Images automatiques */
+
+/* ============================================================
+   ATTRIBUTION AUTOMATIQUE DES IMAGES PAR CARTE DE SORTIE
+   Chaque carte .sortie reçoit une image de fond différente
+   selon son ordre d'apparition dans la page
+============================================================ */
+
+/* Image de fond pour la 1ère carte : Sortie Kayak */
 .sortie:nth-child(1) .image {
     background-image: url('/image/sortie kayak.jpg');
 }
 
+/* Image de fond pour la 2ème carte : Sortie Bateaux Lagon */
 .sortie:nth-child(2) .image {
     background-image: url('/image/sortie bateaux lagon.jpg');
 }
 
+/* Image de fond pour la 3ème carte : Sortie Plongée Sous-Marine */
 .sortie:nth-child(3) .image {
     background-image: url('/image/Sortie Plongée Sous-Marine.jpg');
 }
 
+/* Image de fond pour la 4ème carte : Observation des Dauphins */
 .sortie:nth-child(4) .image {
     background-image: url('/image/Dolphins from Martinique.jpg');
 }
+
+
+
+
+
+
 
 /* ===========================
    CONTENT

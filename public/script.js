@@ -13,6 +13,9 @@ window.onclick = (event) => {
   if (event.target === modal) modal.style.display = "none";
 };
 
+
+
+
 const modal1 = document.getElementById("myModal1");
 const btn1 = document.getElementById("myBtn1");
 const closeBtn1 = document.querySelector(".close1");

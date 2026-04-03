@@ -32,7 +32,7 @@
                 <h2>Sortie de Kayak</h2>
                 <p><strong>Embarquez</strong> pour 2 heures d'aventure maritime</p>
                 <ul>
-                    <li>⏱ Durée : 10 heures</li>
+                    <li>⏱ Durée : 4 heures</li>
                     <li>✔ Tarif adulte : 39 euros</li>
                     <li>✔ Tarif -12 ans : 29 euros</li>
                 </ul>
@@ -120,24 +120,51 @@
 
 
 
-
+<!-- Conteneur principal en grille pour organiser les éléments -->
 <div class="row">
 
+<!-- Section qui contient toutes les cartes de réservation -->
 <section class="card2-content">
-<% resultatReservation.forEach(resultat => { %>
-    <div class="card2">
-        <img src="/image/sortie kayak.jpg" alt="Avatar">
-        <div class="card-contente">
-            <p><strong>Nom :</strong> <%= resultat.nom %></p>
-            <p><strong>Prénom :</strong> <%= resultat.prenom %></p>
-            <p><strong>Numéro :</strong> <%= resultat.numero %></p>
-            <p><strong>Email :</strong> <%= resultat.email %></p>
-            <p><strong>Date réservation :</strong> <%= resultat.date_reservation %></p>
-            <p><strong>Nombre de personnes :</strong> <%= resultat.nombre_personnes %></p>
-            <p><strong>Titre sortie :</strong> <%= resultat.titre_sortie %></p>
+
+    <!-- Boucle EJS : parcourt chaque réservation du tableau resultatReservation -->
+    <% resultatReservation.forEach(resultat => { %>
+
+        <!-- Carte individuelle pour chaque réservation -->
+        <div class="card2">
+
+            <!-- Image illustrative de la sortie -->
+            <img src="/image/sortie kayak.jpg" alt="Avatar">
+
+            <!-- Bloc contenant les informations détaillées de la réservation -->
+            <div class="card-contente">
+
+                <!-- Affichage du nom du client -->
+                <p><strong>Nom :</strong> <%= resultat.nom %></p>
+
+                <!-- Affichage du prénom du client -->
+                <p><strong>Prénom :</strong> <%= resultat.prenom %></p>
+
+                <!-- Affichage du numéro de téléphone -->
+                <p><strong>Numéro :</strong> <%= resultat.numero %></p>
+
+                <!-- Affichage de l'adresse email -->
+                <p><strong>Email :</strong> <%= resultat.email %></p>
+
+                <!-- Affichage de la date de réservation -->
+                <p><strong>Date réservation :</strong> <%= resultat.date_reservation %></p>
+
+                <!-- Affichage du nombre de personnes pour la sortie -->
+                <p><strong>Nombre de personnes :</strong> <%= resultat.nombre_personnes %></p>
+
+                <!-- Affichage du titre de la sortie réservée -->
+                <p><strong>Titre sortie :</strong> <%= resultat.titre_sortie %></p>
+
+            </div>
         </div>
-    </div>
-<% }); %>
+
+    <!-- Fin de la boucle EJS -->
+    <% }); %>
+
 </section>
 
 <section>
@@ -164,11 +191,6 @@
 </section>
 </div>
 
-
-
-
-
-
 <!-- Formulaire ajout client -->
 <section>
     <button id="myBtn1">Inscription</button>
@@ -188,6 +210,12 @@
         </div>
     </div>
 </section>
+
+
+
+
+
+
 
 <script src="/script.js"></script>
 </body>
